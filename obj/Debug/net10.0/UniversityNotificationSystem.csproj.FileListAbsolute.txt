@@ -1,0 +1,14 @@
+/Users/martachitishvili/Desktop/UniversityNotificationSystem/bin/Debug/net10.0/UniversityNotificationSystem
+/Users/martachitishvili/Desktop/UniversityNotificationSystem/bin/Debug/net10.0/UniversityNotificationSystem.deps.json
+/Users/martachitishvili/Desktop/UniversityNotificationSystem/bin/Debug/net10.0/UniversityNotificationSystem.runtimeconfig.json
+/Users/martachitishvili/Desktop/UniversityNotificationSystem/bin/Debug/net10.0/UniversityNotificationSystem.dll
+/Users/martachitishvili/Desktop/UniversityNotificationSystem/bin/Debug/net10.0/UniversityNotificationSystem.pdb
+/Users/martachitishvili/Desktop/UniversityNotificationSystem/obj/Debug/net10.0/UniversityNotificationSystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/martachitishvili/Desktop/UniversityNotificationSystem/obj/Debug/net10.0/UniversityNotificationSystem.AssemblyInfoInputs.cache
+/Users/martachitishvili/Desktop/UniversityNotificationSystem/obj/Debug/net10.0/UniversityNotificationSystem.AssemblyInfo.cs
+/Users/martachitishvili/Desktop/UniversityNotificationSystem/obj/Debug/net10.0/UniversityNotificationSystem.csproj.CoreCompileInputs.cache
+/Users/martachitishvili/Desktop/UniversityNotificationSystem/obj/Debug/net10.0/UniversityNotificationSystem.dll
+/Users/martachitishvili/Desktop/UniversityNotificationSystem/obj/Debug/net10.0/refint/UniversityNotificationSystem.dll
+/Users/martachitishvili/Desktop/UniversityNotificationSystem/obj/Debug/net10.0/UniversityNotificationSystem.pdb
+/Users/martachitishvili/Desktop/UniversityNotificationSystem/obj/Debug/net10.0/UniversityNotificationSystem.genruntimeconfig.cache
+/Users/martachitishvili/Desktop/UniversityNotificationSystem/obj/Debug/net10.0/ref/UniversityNotificationSystem.dll
