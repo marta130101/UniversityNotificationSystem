@@ -33,7 +33,7 @@ namespace UniversityNotificationSystem
             repo.Add(s2);
             repo.Add(s3);
 
-            // lambda 1
+            
             var activeStudents = repo.GetAll().Where(s => s.IsActive);
             Console.WriteLine("\nActive students:");
             foreach (var s in activeStudents)
@@ -41,7 +41,7 @@ namespace UniversityNotificationSystem
                 Console.WriteLine(s.Name);
             }
 
-            // lambda 2
+            
             var highScore = repo.GetAll().Where(s => s.Score > 80);
             Console.WriteLine("\nStudents with score > 80:");
             foreach (var s in highScore)
